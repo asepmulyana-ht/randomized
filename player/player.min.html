@@ -1,0 +1,33 @@
+<div class="love-player">
+  <div class="lp-cover">
+    <img alt="Song cover" src="IMAGE_URL" />
+    <span class="lp-note">♫</span>
+  </div>
+
+  <div class="lp-info">
+    <div class="lp-title">SONG_TITLE</div>
+    <div class="lp-subtitle">Original Song · ♡</div>
+
+    <div class="lp-progress">
+      <span class="lp-current">0:00</span>
+      <input class="lp-seek" max="100" min="0" step="0.1" type="range" value="0" />
+      <span class="lp-duration">0:00</span>
+    </div>
+
+    <div class="lp-controls">
+      <button aria-label="Play music" class="lp-play" type="button">
+        <span class="lp-play-icon"></span>
+      </button>
+
+      <div class="lp-bars">
+        <i></i><i></i><i></i><i></i><i></i>
+      </div>
+
+      <button aria-label="Mute" class="lp-volume" type="button">♫</button>
+    </div>
+  </div>
+
+  <audio class="lp-audio" preload="metadata"
+    src="MP3_URL">
+  </audio>
+</div>
